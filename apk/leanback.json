@@ -1,10 +1,10 @@
 {
-  "code": 60000,
-  "name": "6.0.0",
-  "desc": "新增\n• 手机、平板和电视新增语音助手。语音唤醒默认开启，授予麦克风权限且识别资源就绪后，可说「小影同学」唤醒。\n• 支持语音搜索、直接点播、指定集数、打开直播、切台和回看。播放中可语音暂停、快进、快退或跳到指定时间。在其他页面说「继续播放」，可接着看最近观看的节目。\n• 新增可选的大模型配置，支持扫码填写、获取和选择模型。启用后可用更自然的说法控制应用，在一句话里交代多项操作，也能调整弹幕、字幕、音轨、画面及部分直播、站源和下载设置。\n• 在唤醒、处理、播放和需要进一步确认等场景增加了语音或屏幕提示。\n\n优化\n• 能确定节目或频道时直接开播。遇到多个不同的播放目标时，再询问要看哪一个。\n• 两项离线识别资源会自动下载。下载进度可在「增强设置」查看，中断后可续传，失败可重试。语音助手页默认收起示例命令，点击可按类别展开查看。\n• 通过语音调整弹幕、字幕或画面时，界面会同步显示实际设置。部分设置可选择仅对当前播放生效，或者保存为默认值。\n\n修复\n• 修复部分设备首页播放量等短标签反复闪动的问题。",
+  "code": 60010,
+  "name": "6.0.1",
+  "desc": "优化离线语音包下载。新增备用线路，下载中断后可续传，失败后会自动重试。\n改进电视端收音提示。麦克风未授权、无信号或录音中断时会显示对应状态，录音异常后会尝试恢复。\n优化大模型对台名、片名和集数的纠错及指令执行，减少重复追问。\n语音点播和直播匹配到首个可播放结果后直接开播，省去节目确认环节。",
   "apk": {
-    "arm64_v8a": "https://github.com/SimonWang911/simon-tv-release/releases/download/v6.0.0-simon/Simon-leanback-arm64_v8a.apk",
-    "armeabi_v7a": "https://github.com/SimonWang911/simon-tv-release/releases/download/v6.0.0-simon/Simon-leanback-armeabi_v7a.apk"
+    "arm64_v8a": "https://github.com/SimonWang911/simon-tv-release/releases/download/v6.0.1-simon/Simon-leanback-arm64_v8a.apk",
+    "armeabi_v7a": "https://github.com/SimonWang911/simon-tv-release/releases/download/v6.0.1-simon/Simon-leanback-armeabi_v7a.apk"
   },
   "proxies": [
     "https://gh-proxy.com/",
@@ -13,12 +13,12 @@
   ],
   "integrity": {
     "arm64_v8a": {
-      "size": 92959136,
-      "digest": "sha256:aaec00e21ccddbfec61f0191dacca4cd0d162e0047cb9e1a3cdc5ee26e34e501"
+      "size": 92958296,
+      "digest": "sha256:fd73e80a8fb30f38490b093126c4c5983b6991e833979cb5adf6e8d64e97d7bd"
     },
     "armeabi_v7a": {
-      "size": 75510470,
-      "digest": "sha256:d5160070895140e2475a80da892cab7b2fe93550055d0e3110c2c447ff0d6549"
+      "size": 75509630,
+      "digest": "sha256:ef4aa9f6710ee555616a987d86dbdad2a8ba5f12d599c80c1ce8523aa0eb6a96"
     }
   }
 }
